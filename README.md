@@ -1,6 +1,6 @@
 # HLTH-20058: Pure Lean 4 Formal Resolution of HLTH-20058: Bio-Nanotechnology for COVID-19 Pandemic Management, Rapid Diagnostics, and Antiviral Barriers
 
-[![Verify Lean 4](https://github.com/sntntHb/hlth-20058-covid19-bionano-pandemic-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20058-covid19-bionano-pandemic-lean4/actions/workflows/verify-lean4.yml)
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20058-covid19-bionano-pandemic-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20058-covid19-bionano-pandemic-lean4/actions/workflows/verify-lean4.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25512610.svg)](https://doi.org/10.5281/zenodo.25512610)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) formalization addressing **HLTH-20058** (Praveena Paliwal, Saman Sargolzaei, Sheetal K. Bhardwaj, Vinay Bhardwaj, Chandra Kumar Dixit, and Ajeet Kaushik, *"Grand Challenges in Bio-Nanotechnology to Manage the COVID-19 Pandemic"*, *Frontiers in Nanotechnology*, 2020, `doi:10.3389/fnano.2020.571284`).
 
@@ -9,3 +9,7 @@ Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero externa
 lean -o COVID19BioNanoPandemicResolution.olean COVID19BioNanoPandemicResolution.lean
 python3 verify_all.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25512610`](https://doi.org/10.5281/zenodo.25512610)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25512609`](https://doi.org/10.5281/zenodo.25512609)
