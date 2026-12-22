@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20058: Bio-Nanotechnology for COVID-19 Pandemic Management, Rapid Diagnostics, and Antiviral Barriers",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20058: Grand Challenges in Bio-Nanotechnology to Manage COVID-19 (Paliwal et al., Front. Nanotechnol. 2020)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "covid-19",
+    "pandemic-preparedness",
+    "point-of-care-diagnostics",
+    "hlth-20058"
+  ]
+}

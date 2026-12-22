@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20058: Bio-Nanotechnology for COVID-19 Pandemic Management, Rapid Diagnostics, and Antiviral Barriers"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20058-covid19-bionano-pandemic-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-22"
+keywords:
+  - lean4
+  - formal-verification
+  - covid-19
+  - pandemic-preparedness
+  - point-of-care-diagnostics
+  - hlth-20058
