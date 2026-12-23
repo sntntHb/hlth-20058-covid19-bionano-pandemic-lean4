@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20058: Bio-Nanotechnology for COVID-19 Pandemic Management, Rapid Diagnostics, and Antiviral Barriers",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20058: Grand Challenges in Bio-Nanotechnology to Manage COVID-19 (Paliwal et al., Front. Nanotechnol. 2020)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20058: Bio-Nanotechnology for COVID-19 Pandemic Management, Rapid Diagnostics, and Antiviral Barriers",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20058</strong> (Praveena Paliwal, Saman Sargolzaei, Sheetal K. Bhardwaj, Vinay Bhardwaj, Chandra Kumar Dixit, and Ajeet Kaushik, <em>Grand Challenges in Bio-Nanotechnology to Manage the COVID-19 Pandemic</em>, <em>Frontiers in Nanotechnology</em>, 2020, DOI: 10.3389/fnano.2020.571284), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Bio-Nanotechnology for COVID-19 Pandemic Management, Rapid Diagnostics, and Antiviral Barriers</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>rapid_nanobiosensor_outbreak_containment_gain</code> shows that for cohort scale <code>g &gt; 0</code>, lowering the adverse rate from <code>t0</code> to <code>t1</code> (<code>t1 &lt; t0</code>) yields an exact reduction of <code>g(t0 − t1) &gt; 0</code>; (2) <code>point_of_care_diagnostic_cost_access_expansion</code> (point of care diagnostic cost access expansion) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (3) <code>dual_filter_antiviral_nanocoating_escape_bound</code> shows that for independent miss rates <code>p1, p2 ∈ (0, 1)</code>, joint miss rate <code>p1·p2</code> lies strictly below both <code>p1</code> and <code>p2</code>, with reductions <code>p1(1 − p2)</code> and <code>(1 − p1)p2</code>; (4) <code>pandemic_preparedness_regional_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · g0 i) &lt; finSum (fun i =&gt; N i · g1 i)</code>). A concrete exact-rational witness <code>covid19_bionano_witness</code> over <code>RatQ</code> verifies <code>B = 5000, p0 = 50, p1 = 10</code> satisfying <code>B / p1 − B / p0 = 400 ∧ B / p0 &lt; B / p1</code>.</p><p>All proofs are machine-checked in <code>COVID19BioNanoPandemicResolution.lean</code> (1,181 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20058-covid19-bionano-pandemic-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "pandemic-preparedness",
     "point-of-care-diagnostics",
     "hlth-20058"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fnano.2020.571284",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
